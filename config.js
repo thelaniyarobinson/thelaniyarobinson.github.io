@@ -1,6 +1,6 @@
 // Edit these values before publishing. Empty links remain hidden or visibly pending.
 window.PORTFOLIO_CONFIG = {
-  matchflowRepositoryUrl: "", // Actual project repository, e.g. https://github.com/OWNER/REPOSITORY
+  matchflowRepositoryUrl: "https://github.com/Yateeka/Teamy", // Original collaborative project repository
   linkedinUrl: "https://www.linkedin.com/in/laniyarobinson/",
   githubProfileUrl: "https://github.com/thelaniyarobinson",
   email: "laniya@laniyadanyelle.com",
